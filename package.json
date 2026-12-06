@@ -1,6 +1,6 @@
 {
   "name": "svg-to-flutter",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Convert an SVG into Flutter code: a CustomPainter, a raw Path builder, or a draw-on animation for svg_animate. Runs in the terminal or as a library.",
   "keywords": [
     "svg",
