@@ -1,0 +1,38 @@
+{
+  "name": "svg-to-flutter",
+  "version": "0.1.0",
+  "description": "Convert an SVG into Flutter code: a CustomPainter, a raw Path builder, or a draw-on animation for svg_animate. Runs in the terminal or as a library.",
+  "keywords": [
+    "svg",
+    "flutter",
+    "dart",
+    "custompainter",
+    "path",
+    "converter",
+    "cli",
+    "svg-animate"
+  ],
+  "license": "BSD-3-Clause",
+  "author": "Ivan Chernokniznikov <chrnknzhnkv@gmail.com> (https://treamz.me)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Treamz/svg-to-flutter.git"
+  },
+  "homepage": "https://treamz.me/tools/svg-to-flutter",
+  "bin": {
+    "svg-to-flutter": "bin/svg-to-flutter.js"
+  },
+  "main": "lib/index.js",
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
